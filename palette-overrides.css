@@ -3426,3 +3426,13 @@ html body main section#feedback > * {
             linear-gradient(145deg, #14213D 0%, #14213D 38%, #7A1F2B 100%) !important;
     }
 }
+
+/* FEEDBACK — texto solicitado em cinza-pedra, sem alterar controlos ou botões. */
+html body main section#feedback .feedback-header h2,
+html body main section#feedback .feedback-intro h3,
+html body main section#feedback .feedback-field > label,
+html body main section#feedback .feedback-consent > span,
+html body main section#feedback .feedback-privacy-note {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+}
