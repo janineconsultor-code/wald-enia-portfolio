@@ -3285,3 +3285,17 @@ html body main section#hero.ws-hero .ws-hero__video iframe {
         width: 100% !important;
     }
 }
+
+/* FEEDBACK — botão alinhado com a paleta cromática */
+html body #feedback .feedback-form .feedback-submit {
+    background: var(--burgundy, #7A1F2B) !important;
+    border: 1px solid var(--burgundy, #7A1F2B) !important;
+    color: var(--navy, #14213D) !important;
+}
+
+html body #feedback .feedback-form .feedback-submit:hover,
+html body #feedback .feedback-form .feedback-submit:focus-visible {
+    background: var(--burgundy, #7A1F2B) !important;
+    border-color: var(--navy, #14213D) !important;
+    color: var(--navy, #14213D) !important;
+}
