@@ -3365,3 +3365,13 @@ html body footer.site-footer > a {
     color: inherit !important;
     text-decoration: none !important;
 }
+
+
+/* FEEDBACK — remover apenas a palavra decorativa repetida sob o título. */
+html body main section#feedback .feedback-header::before,
+html body main section#feedback .feedback-header::after,
+html body main section#feedback .feedback-header h2::before,
+html body main section#feedback .feedback-header h2::after {
+    content: none !important;
+    display: none !important;
+}
