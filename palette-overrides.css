@@ -3324,3 +3324,16 @@ html body #feedback .feedback-form .feedback-submit:focus-visible * {
     border-color: var(--color-burgundy, #7A1F2B) !important;
     color: var(--color-stone, #E7E3DC) !important;
 }
+
+
+/* RODAPÉ — Política de Privacidade com a mesma tipografia do copyright */
+html body footer.site-footer > a {
+    margin: 0 !important;
+    font-family: inherit !important;
+    font-size: 11px !important;
+    font-weight: inherit !important;
+    line-height: 1.6 !important;
+    letter-spacing: inherit !important;
+    color: inherit !important;
+    text-decoration: none !important;
+}
