@@ -3586,14 +3586,16 @@ html body header.site-header a.logo .logo-description {
 }
 
 
-/* HERO — cor exacta do rótulo «DESIGNER GRÁFICA». */
-html body main#main section#hero.ws-hero p.eyebrow.ws-hero__eyebrow,
-html body main section#hero.ws-hero p.eyebrow.ws-hero__eyebrow,
-html body #hero.ws-hero .hero-content p.ws-hero__eyebrow {
+/* CABEÇALHO — «Designer Gráfica» no logótipo, em cinza-pedra. */
+html body header.site-header a.logo > span.logo-description,
+html body header.site-header a.logo:link > span.logo-description,
+html body header.site-header a.logo:visited > span.logo-description,
+html body header.site-header a.logo:hover > span.logo-description,
+html body header.site-header a.logo:focus > span.logo-description {
     color: #E7E3DC !important;
     -webkit-text-fill-color: #E7E3DC !important;
     opacity: 1 !important;
-    background: none !important;
+    background: transparent !important;
     background-image: none !important;
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
