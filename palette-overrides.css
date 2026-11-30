@@ -3120,3 +3120,64 @@ html body main section#contacto.contacto-dados-only > .contacto-heading > h2[dat
         justify-self: stretch;
     }
 }
+
+
+/* HERO — grelha interna explícita para separar texto e vídeo. */
+#hero.ws-hero > .ws-hero__layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 0.95fr) !important;
+    grid-template-areas: "content video" !important;
+    align-items: center !important;
+    gap: clamp(32px, 5vw, 76px) !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    margin: auto !important;
+    position: relative;
+    z-index: 2;
+}
+#hero.ws-hero > .ws-hero__layout > .ws-hero__content {
+    grid-area: content !important;
+    width: 100% !important;
+    max-width: 680px !important;
+    min-width: 0;
+}
+#hero.ws-hero > .ws-hero__layout > .ws-hero__video {
+    grid-area: video !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 680px !important;
+    margin: 0 !important;
+    aspect-ratio: 16 / 9 !important;
+    overflow: hidden;
+    justify-self: end;
+    align-self: center;
+}
+#hero.ws-hero > .ws-hero__layout > .ws-hero__video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+@media (max-width: 900px) and (min-width: 701px) {
+    #hero.ws-hero > .ws-hero__layout {
+        grid-template-columns: minmax(0, 1fr) minmax(260px, 0.9fr) !important;
+        gap: 26px !important;
+    }
+}
+@media (max-width: 700px) {
+    #hero.ws-hero > .ws-hero__layout {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-areas:
+            "content"
+            "video" !important;
+        gap: 28px !important;
+    }
+    #hero.ws-hero > .ws-hero__layout > .ws-hero__content {
+        max-width: 100% !important;
+    }
+    #hero.ws-hero > .ws-hero__layout > .ws-hero__video {
+        width: 100% !important;
+        max-width: 100% !important;
+        justify-self: stretch;
+    }
+}
