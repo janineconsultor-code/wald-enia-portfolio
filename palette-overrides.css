@@ -3436,3 +3436,76 @@ html body main section#feedback .feedback-privacy-note {
     color: #E7E3DC !important;
     -webkit-text-fill-color: #E7E3DC !important;
 }
+
+
+/* HERO — fundo orgânico com o mesmo tratamento gráfico da secção Feedback.
+   Aplicação exclusiva ao Hero; conteúdo, vídeo e CTA mantêm-se. */
+html body main section#hero.ws-hero {
+    position: relative !important;
+    isolation: isolate !important;
+    overflow: hidden !important;
+    background-color: #14213D !important;
+    background-image:
+        radial-gradient(ellipse 72% 66% at 100% 100%, rgba(231, 227, 220, .92) 0%, rgba(231, 227, 220, .52) 24%, transparent 64%),
+        radial-gradient(ellipse 68% 72% at 82% 94%, rgba(122, 31, 43, .96) 0%, rgba(122, 31, 43, .70) 36%, transparent 72%),
+        radial-gradient(ellipse 62% 52% at 18% 110%, rgba(122, 31, 43, .72) 0%, transparent 70%),
+        linear-gradient(132deg, #14213D 0%, #14213D 34%, #341B30 58%, #7A1F2B 100%) !important;
+    color: #E7E3DC !important;
+}
+html body main section#hero.ws-hero::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 0 !important;
+    inset: -18% -8% -24% -12% !important;
+    pointer-events: none !important;
+    border-radius: 48% 0 0 42% / 34% 0 0 56% !important;
+    transform: rotate(-8deg) !important;
+    background:
+        linear-gradient(164deg, transparent 22%, rgba(231, 227, 220, .13) 39%, rgba(231, 227, 220, .30) 48%, transparent 63%),
+        linear-gradient(164deg, transparent 40%, rgba(122, 31, 43, .50) 54%, rgba(122, 31, 43, .18) 68%, transparent 82%) !important;
+}
+html body main section#hero.ws-hero::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 0 !important;
+    inset: 34% -16% -42% 28% !important;
+    pointer-events: none !important;
+    border-radius: 50% 0 0 0 / 58% 0 0 0 !important;
+    transform: rotate(-12deg) !important;
+    background: linear-gradient(154deg, transparent 8%, rgba(231, 227, 220, .10) 28%, rgba(231, 227, 220, .32) 48%, rgba(122, 31, 43, .20) 70%, transparent 90%) !important;
+    filter: blur(2px) !important;
+}
+html body main section#hero.ws-hero > .ws-hero__layout {
+    position: relative !important;
+    z-index: 2 !important;
+}
+html body main section#hero.ws-hero > .hero-scroll {
+    position: absolute !important;
+    z-index: 3 !important;
+    color: #E7E3DC !important;
+}
+html body main section#hero.ws-hero .ws-hero__eyebrow,
+html body main section#hero.ws-hero h1,
+html body main section#hero.ws-hero h1 span,
+html body main section#hero.ws-hero .ws-hero__description,
+html body main section#hero.ws-hero .hero-scroll,
+html body main section#hero.ws-hero .hero-scroll span:last-child {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+}
+html body main section#hero.ws-hero .ws-hero__button {
+    background-color: #7A1F2B !important;
+    border-color: #7A1F2B !important;
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+}
+@media (max-width: 700px) {
+    html body main section#hero.ws-hero {
+        background-image:
+            radial-gradient(ellipse 110% 42% at 100% 100%, rgba(231, 227, 220, .82) 0%, transparent 68%),
+            radial-gradient(ellipse 105% 54% at 90% 92%, rgba(122, 31, 43, .88) 0%, transparent 72%),
+            linear-gradient(145deg, #14213D 0%, #14213D 38%, #7A1F2B 100%) !important;
+    }
+}
