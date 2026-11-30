@@ -3566,3 +3566,21 @@ html body header.site-header > a.logo .logo-description {
     color: #E7E3DC !important;
     -webkit-text-fill-color: #E7E3DC !important;
 }
+
+
+/* CABEÇALHO — fixar o logótipo (nome e descrição) em cinza-pedra. */
+html body header.site-header a.logo,
+html body header.site-header a.logo:link,
+html body header.site-header a.logo:visited,
+html body header.site-header a.logo:hover,
+html body header.site-header a.logo:focus,
+html body header.site-header a.logo .logo-name,
+html body header.site-header a.logo .logo-description {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+    background: transparent !important;
+    background-image: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    text-decoration: none !important;
+}
