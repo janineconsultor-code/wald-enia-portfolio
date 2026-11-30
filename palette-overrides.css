@@ -3337,3 +3337,31 @@ html body footer.site-footer > a {
     color: inherit !important;
     text-decoration: none !important;
 }
+
+/* CORRECÇÃO FINAL — botão Feedback e tipografia do rodapé */
+html body #feedback .feedback-form button.feedback-submit,
+html body #feedback .feedback-form button.feedback-submit:hover,
+html body #feedback .feedback-form button.feedback-submit:focus,
+html body #feedback .feedback-form button.feedback-submit:focus-visible,
+html body #feedback .feedback-form button.feedback-submit:active {
+    background-color: #7A1F2B !important;
+    border-color: #7A1F2B !important;
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+}
+
+/* O link usa exactamente a escala tipográfica do copyright. */
+html body footer.site-footer > p,
+html body footer.site-footer > a {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: inherit !important;
+    font-size: 11px !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+    color: inherit !important;
+    text-decoration: none !important;
+}
