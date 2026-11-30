@@ -3257,3 +3257,31 @@ html body main section#hero.ws-hero .ws-hero__video iframe {
     border: 0 !important;
     border-radius: 6px !important;
 }
+
+
+/* HERO — moldura igual à fotografia de Sobre mim; proporção aplicada ao iframe. */
+html body main section#hero.ws-hero .ws-hero__video {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: min(42vw, 620px) !important;
+    padding: 10px !important;
+    border: 1px solid rgba(231, 227, 220, 0.22) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    background: transparent !important;
+    aspect-ratio: auto !important;
+}
+html body main section#hero.ws-hero .ws-hero__video iframe {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    border: 0 !important;
+    border-radius: 6px !important;
+}
+@media screen and (max-width: 700px) {
+    html body main section#hero.ws-hero .ws-hero__video {
+        width: 100% !important;
+    }
+}
