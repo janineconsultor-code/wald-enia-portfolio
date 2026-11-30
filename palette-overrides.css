@@ -3544,3 +3544,16 @@ html body main section#hero.ws-hero .hero-content > h1 span {
         right: clamp(12px, 4vw, 64px) !important;
     }
 }
+
+
+/* HERO — aplicar cinza-pedra exclusivamente ao nome e ao cargo. */
+html body main section#hero.ws-hero .hero-content .ws-hero__eyebrow,
+html body main section#hero.ws-hero .hero-content h1,
+html body main section#hero.ws-hero .hero-content h1 span {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+    background: none !important;
+    background-image: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+}
