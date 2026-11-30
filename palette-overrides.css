@@ -3522,3 +3522,17 @@ html body main section#hero.ws-hero .hero-content h1 span {
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+
+
+/* HERO — nome e identificação profissional em cinza-pedra.
+   Não altera a grelha nem a posição do vídeo à direita. */
+html body main section#hero.ws-hero .hero-content > .ws-hero__eyebrow,
+html body main section#hero.ws-hero .hero-content > h1,
+html body main section#hero.ws-hero .hero-content > h1 span {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+    background: transparent !important;
+    background-image: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+}
