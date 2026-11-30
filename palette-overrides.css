@@ -3536,3 +3536,11 @@ html body main section#hero.ws-hero .hero-content > h1 span {
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+
+
+/* HERO — deslocar ligeiramente o vídeo para a direita, mantendo-o na linha visual do nome. */
+@media screen and (min-width: 701px) {
+    html body main section#hero.ws-hero .ws-hero__video {
+        right: clamp(12px, 4vw, 64px) !important;
+    }
+}
