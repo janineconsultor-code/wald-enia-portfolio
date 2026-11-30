@@ -3237,3 +3237,23 @@ html body main section#contacto.contacto-dados-only > .contacto-heading > h2[dat
         margin: 0 !important;
     }
 }
+
+
+/* HERO — moldura do vídeo inspirada na moldura da fotografia da secção Sobre. */
+html body main section#hero.ws-hero .ws-hero__video {
+    box-sizing: border-box !important;
+    padding: 10px !important;
+    border: 1px solid rgba(231, 227, 220, 0.22) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    background: transparent !important;
+    aspect-ratio: auto !important;
+}
+html body main section#hero.ws-hero .ws-hero__video iframe {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    border: 0 !important;
+    border-radius: 6px !important;
+}
