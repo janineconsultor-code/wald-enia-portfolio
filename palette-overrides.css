@@ -3181,3 +3181,59 @@ html body main section#contacto.contacto-dados-only > .contacto-heading > h2[dat
         justify-self: stretch;
     }
 }
+
+
+/* HERO — correcção de posicionamento: vídeo ancorado à direita da secção. */
+@media screen and (min-width: 701px) {
+    html body main section#hero.ws-hero {
+        display: block !important;
+        position: relative !important;
+    }
+    html body main section#hero.ws-hero > .ws-hero__layout {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+    }
+    html body main section#hero.ws-hero .ws-hero__content {
+        width: 48% !important;
+        max-width: 660px !important;
+        margin-right: auto !important;
+    }
+    html body main section#hero.ws-hero .ws-hero__video {
+        position: absolute !important;
+        top: 50% !important;
+        right: clamp(24px, 7vw, 110px) !important;
+        left: auto !important;
+        transform: translateY(-50%) !important;
+        width: min(42vw, 620px) !important;
+        max-width: none !important;
+        margin: 0 !important;
+        aspect-ratio: 16 / 9 !important;
+        z-index: 4 !important;
+    }
+}
+@media screen and (max-width: 700px) {
+    html body main section#hero.ws-hero {
+        display: grid !important;
+    }
+    html body main section#hero.ws-hero > .ws-hero__layout {
+        display: grid !important;
+        position: relative !important;
+    }
+    html body main section#hero.ws-hero .ws-hero__content {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    html body main section#hero.ws-hero .ws-hero__video {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        left: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+}
