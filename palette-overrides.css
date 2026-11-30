@@ -3600,3 +3600,25 @@ html body header.site-header a.logo:focus > span.logo-description {
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+
+
+/* CABEÇALHO — navegação e selector de idioma em cinza-pedra. */
+html body header.site-header nav.main-nav > a,
+html body header.site-header nav.main-nav > a:link,
+html body header.site-header nav.main-nav > a:visited,
+html body header.site-header nav.main-nav > a:hover,
+html body header.site-header nav.main-nav > a:focus,
+html body header.site-header nav.main-nav > a:focus-visible,
+html body header.site-header nav.main-nav > a:active,
+html body header.site-header .language-switch > button.language-button,
+html body header.site-header .language-switch > button.language-button:hover,
+html body header.site-header .language-switch > button.language-button:focus,
+html body header.site-header .language-switch > button.language-button.active,
+html body header.site-header .language-switch > span {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+    opacity: 1 !important;
+    background: transparent !important;
+    background-image: none !important;
+    text-decoration: none !important;
+}
