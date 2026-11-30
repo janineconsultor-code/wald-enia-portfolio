@@ -3509,3 +3509,16 @@ html body main section#hero.ws-hero .ws-hero__button {
             linear-gradient(145deg, #14213D 0%, #14213D 38%, #7A1F2B 100%) !important;
     }
 }
+
+
+/* HERO — garantir o nome e a identificação profissional em cinza-pedra. */
+html body main section#hero.ws-hero .ws-hero__eyebrow,
+html body main section#hero.ws-hero .hero-content h1,
+html body main section#hero.ws-hero .hero-content h1 span {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+    background: none !important;
+    background-image: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+}
