@@ -3557,3 +3557,12 @@ html body main section#hero.ws-hero .hero-content h1 span {
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+
+
+/* CABEÇALHO — logótipo da página inicial em cinza-pedra. */
+html body header.site-header > a.logo,
+html body header.site-header > a.logo .logo-name,
+html body header.site-header > a.logo .logo-description {
+    color: #E7E3DC !important;
+    -webkit-text-fill-color: #E7E3DC !important;
+}
