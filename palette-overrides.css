@@ -997,8 +997,7 @@
 #inspiracoes::before,
 #inspiracoes::after,
 #contacto::before,
-#contacto::after {
-    content: none !important;
+#contacto::after {    content: none !important;
     display: none !important;
 }
 
@@ -1997,8 +1996,7 @@ main section [class*="block-number"] {
     margin: clamp(42px, 5vw, 64px) auto 0;
 }
 
-#processo-criativo .process-item,
-#inspiracoes.ws-inspirations .ws-inspiration-card {
+#processo-criativo .process-item,#inspiracoes.ws-inspirations .ws-inspiration-card {
     display: block;
     min-width: 0;
     margin: 0;
@@ -2999,7 +2997,6 @@ html body #contacto.contacto-dados-only .contacto-heading h2 {
     font-family: "Bodoni Moda", Georgia, serif !important;
 }
 
-
 /* CORRECÇÃO FINAL — título de Contactos com a mesma tipografia dos títulos de secção. */
 html body main section#contacto.contacto-dados-only > .contacto-heading > h2 {
     font-family: "Bodoni Moda", Georgia, serif !important;
@@ -3621,4 +3618,13 @@ html body header.site-header .language-switch > span {
     background: transparent !important;
     background-image: none !important;
     text-decoration: none !important;
+}
+
+/* HERO — alinhar o topo do vídeo com o início do nome e aproximá-lo da margem direita. */
+@media screen and (min-width: 701px) {
+    html body main section#hero.ws-hero .ws-hero__video {
+        top: 192px !important;
+        right: clamp(8px, 1.5vw, 24px) !important;
+        transform: none !important;
+    }
 }
