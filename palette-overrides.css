@@ -3628,3 +3628,13 @@ html body header.site-header .language-switch > span {
         transform: none !important;
     }
 }
+
+
+/* HERO — correcção vertical: subir o vídeo para aproximar o topo da linha do nome. */
+@media screen and (min-width: 701px) {
+    html body main section#hero.ws-hero .ws-hero__video {
+        top: 120px !important;
+        right: clamp(8px, 1.5vw, 24px) !important;
+        transform: none !important;
+    }
+}
