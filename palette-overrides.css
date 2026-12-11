@@ -3872,3 +3872,24 @@ html body header.site-header .language-switch > span {
         z-index: 1001 !important;
     }
 }
+/* AJUSTE DE ESPACAMENTO ENTRE IDIOMAS E MENU MOBILE. */
+@media screen and (max-width: 900px) {
+    html body header.site-header {
+        grid-template-columns: minmax(0, 1fr) auto 44px !important;
+        column-gap: 18px !important;
+    }
+
+    html body header.site-header > .language-switch {
+        margin-right: 8px !important;
+        padding-right: 4px !important;
+        position: relative !important;
+        z-index: 1001 !important;
+    }
+
+    html body header.site-header > button.menu-toggle {
+        width: 42px !important;
+        min-width: 42px !important;
+        margin-left: 0 !important;
+        justify-self: end !important;
+    }
+}
