@@ -3398,9 +3398,15 @@ html body header.site-header .language-switch > span {
     }
 }
 
-/* HERO — layout responsivo consolidado
-   Desktop: texto e vídeo em duas colunas.
-   Mobile: conteúdo seguido do vídeo, em coluna única. */
+/* HERO — sistema responsivo consolidado
+   Ecrãs largos: duas colunas.
+   Tablets e telemóveis: composição vertical.
+   Ecrãs estreitos: tipografia e espaçamentos reduzidos. */
+#hero.ws-hero {
+    box-sizing: border-box !important;
+    min-height: 100svh !important;
+}
+
 #hero.ws-hero > .ws-hero__layout {
     display: grid !important;
     grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr) !important;
@@ -3454,18 +3460,44 @@ html body header.site-header .language-switch > span {
     border-radius: 6px !important;
 }
 
-@media screen and (min-width: 701px) and (max-width: 900px) {
+/* Tablet: empilhar para evitar colunas comprimidas. */
+@media screen and (min-width: 701px) and (max-width: 1100px) {
+    #hero.ws-hero {
+        min-height: 100svh !important;
+        padding: clamp(120px, 15vh, 160px) clamp(32px, 7vw, 84px) 100px !important;
+    }
+
     #hero.ws-hero > .ws-hero__layout {
-        grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr) !important;
-        gap: 24px !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-areas:
+            "content"
+            "video" !important;
+        gap: clamp(28px, 4vh, 42px) !important;
+    }
+
+    #hero.ws-hero > .ws-hero__layout > .ws-hero__content {
+        max-width: 760px !important;
     }
 
     #hero.ws-hero > .ws-hero__layout > .ws-hero__video {
-        margin-top: 38px !important;
+        width: min(100%, 760px) !important;
+        max-width: 760px !important;
+        margin: 0 auto !important;
+        justify-self: center !important;
+    }
+
+    #hero.ws-hero h1 {
+        font-size: clamp(64px, 8vw, 104px) !important;
     }
 }
 
+/* Telemóvel: coluna única e vídeo à largura disponível. */
 @media screen and (max-width: 700px) {
+    #hero.ws-hero {
+        min-height: 100svh !important;
+        padding: 112px 7vw 96px !important;
+    }
+
     #hero.ws-hero > .ws-hero__layout {
         grid-template-columns: minmax(0, 1fr) !important;
         grid-template-areas:
@@ -3480,11 +3512,42 @@ html body header.site-header .language-switch > span {
         max-width: 100% !important;
     }
 
+    #hero.ws-hero h1 {
+        font-size: clamp(48px, 12vw, 76px) !important;
+        line-height: 0.98 !important;
+    }
+
+    #hero.ws-hero .ws-hero__description {
+        max-width: 100% !important;
+        margin-top: 22px !important;
+        font-size: clamp(14px, 3.8vw, 16px) !important;
+    }
+
     #hero.ws-hero > .ws-hero__layout > .ws-hero__video {
         width: 100% !important;
         max-width: 100% !important;
         margin: 0 !important;
+        padding: 7px !important;
         justify-self: stretch !important;
+    }
+}
+
+/* Ecrãs estreitos: reduzir o espaço vertical e impedir overflow. */
+@media screen and (max-width: 380px) {
+    #hero.ws-hero {
+        padding: 104px 6vw 84px !important;
+    }
+
+    #hero.ws-hero > .ws-hero__layout {
+        gap: 20px !important;
+    }
+
+    #hero.ws-hero h1 {
+        font-size: clamp(44px, 11.5vw, 54px) !important;
+    }
+
+    #hero.ws-hero > .ws-hero__layout > .ws-hero__video {
+        padding: 6px !important;
     }
 }
 
