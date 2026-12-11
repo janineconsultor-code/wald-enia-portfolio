@@ -3893,3 +3893,14 @@ html body header.site-header .language-switch > span {
         justify-self: end !important;
     }
 }
+
+/* MENU MOBILE FIXO — permanece acessível durante o scroll. */
+@media screen and (max-width: 900px) {
+    html body header.site-header > button.menu-toggle {
+        position: fixed !important;
+        top: 22px !important;
+        right: 6vw !important;
+        left: auto !important;
+        z-index: 2147483000 !important;
+    }
+}
