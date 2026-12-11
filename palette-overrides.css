@@ -3730,3 +3730,56 @@ html body header.site-header .language-switch > span {
         z-index: 1001 !important;
     }
 }
+
+/* MENU MOBILE — posicionamento independente do fluxo do cabeçalho. */
+@media screen and (max-width: 1200px) {
+    html body header.site-header > button.menu-toggle {
+        display: flex !important;
+        position: fixed !important;
+        top: 16px !important;
+        right: 5vw !important;
+        left: auto !important;
+        z-index: 2147483000 !important;
+        width: 46px !important;
+        min-width: 46px !important;
+        height: 46px !important;
+        margin: 0 !important;
+        padding: 10px !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        border: 1px solid #14213D !important;
+        border-radius: 3px !important;
+        background: #E7E3DC !important;
+        color: #14213D !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        clip: auto !important;
+        clip-path: none !important;
+    }
+
+    html body header.site-header > button.menu-toggle span {
+        display: block !important;
+        position: static !important;
+        width: 22px !important;
+        min-width: 22px !important;
+        height: 2px !important;
+        min-height: 2px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #14213D !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    html body header.site-header > nav.main-nav {
+        position: fixed !important;
+        top: 70px !important;
+        right: 5vw !important;
+        left: 5vw !important;
+        z-index: 2147482999 !important;
+    }
+}
