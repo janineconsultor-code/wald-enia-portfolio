@@ -3690,3 +3690,43 @@ html body header.site-header .language-switch > span {
         aspect-ratio: auto !important;
     }
 }
+
+/* CORRECCAO DE NAVEGACAO MOBILE — garantir visibilidade do menu sanduiche. */
+@media screen and (max-width: 900px) {
+    html body header.site-header {
+        z-index: 1000 !important;
+    }
+
+    html body header.site-header > button.menu-toggle {
+        display: flex !important;
+        flex: 0 0 42px !important;
+        width: 42px !important;
+        min-width: 42px !important;
+        height: 42px !important;
+        margin-left: auto !important;
+        padding: 9px !important;
+        position: relative !important;
+        z-index: 1002 !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        border: 1px solid #14213D !important;
+        border-radius: 2px !important;
+        background: #E7E3DC !important;
+        color: #14213D !important;
+        -webkit-appearance: none;
+        appearance: none;
+    }
+
+    html body header.site-header > button.menu-toggle span {
+        display: block !important;
+        width: 20px !important;
+        height: 2px !important;
+        flex: 0 0 2px !important;
+        background: #14213D !important;
+        opacity: 1;
+    }
+
+    html body header.site-header > nav.main-nav {
+        z-index: 1001 !important;
+    }
+}
