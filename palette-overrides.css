@@ -3403,7 +3403,7 @@ html body header.site-header .language-switch > span {
    Mobile: conteúdo seguido do vídeo, em coluna única. */
 #hero.ws-hero > .ws-hero__layout {
     display: grid !important;
-    grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr) !important;
+    grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr) !important;
     grid-template-areas: "content video" !important;
     align-items: start !important;
     gap: clamp(28px, 4vw, 64px) !important;
@@ -3432,7 +3432,7 @@ html body header.site-header .language-switch > span {
     align-self: start !important;
     box-sizing: border-box !important;
     width: 100% !important;
-    max-width: 680px !important;
+    max-width: 760px !important;
     min-width: 0 !important;
     margin: 42px 0 0 !important;
     padding: 10px !important;
@@ -3456,7 +3456,7 @@ html body header.site-header .language-switch > span {
 
 @media screen and (min-width: 701px) and (max-width: 900px) {
     #hero.ws-hero > .ws-hero__layout {
-        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr) !important;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr) !important;
         gap: 24px !important;
     }
 
