@@ -3886,3 +3886,9 @@ html body main section#hero.ws-hero .hero-content > h1,
 html body main section#hero.ws-hero .hero-content > h1 span {
     font-family: "Bodoni Moda", Georgia, serif !important;
 }
+
+
+/* CONTACTOS — neutralizar a antiga excepção serifada do rótulo. */
+html body main section#contacto.contacto-dados-only .contacto-heading .eyebrow {
+    font-family: "Lato", Arial, sans-serif !important;
+}
