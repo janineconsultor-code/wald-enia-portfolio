@@ -3950,3 +3950,37 @@ html body main section#contacto.contacto-dados-only > .contacto-heading > h2[dat
     font-variant: normal !important;
     text-transform: none !important;
 }
+
+
+/* DIMENSÕES COMUNS — CTA «Pedir um projeto» e botão «Enviar feedback».
+   Ambos partilham a mesma caixa e a mesma escala tipográfica. */
+html body main section#pedido-projeto.ws-project-request .ws-project-request__button,
+html body main section#feedback form.feedback-form > button.feedback-submit,
+html body main section#feedback form.feedback-form > button.feedback-submit:hover,
+html body main section#feedback form.feedback-form > button.feedback-submit:focus,
+html body main section#feedback form.feedback-form > button.feedback-submit:focus-visible,
+html body main section#feedback form.feedback-form > button.feedback-submit:active {
+    box-sizing: border-box !important;
+    width: 173px !important;
+    min-width: 173px !important;
+    max-width: 173px !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    max-height: 46px !important;
+    padding: 14px 22px !important;
+    font-family: "Lato", Arial, sans-serif !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.1em !important;
+}
+html body main section#pedido-projeto.ws-project-request .ws-project-request__button {
+    text-transform: uppercase !important;
+}
+html body main section#feedback form.feedback-form > button.feedback-submit,
+html body main section#feedback form.feedback-form > button.feedback-submit:hover,
+html body main section#feedback form.feedback-form > button.feedback-submit:focus,
+html body main section#feedback form.feedback-form > button.feedback-submit:focus-visible,
+html body main section#feedback form.feedback-form > button.feedback-submit:active {
+    text-transform: none !important;
+}
