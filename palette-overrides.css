@@ -4003,3 +4003,18 @@ html body main section#hero.ws-hero .hero-content > h1,
 html body main section#hero.ws-hero .hero-content > h1 span {
     font-family: "Bodoni Moda", Georgia, serif !important;
 }
+
+
+/* NORMALIZAÇÃO TIPOGRÁFICA FINAL
+   Lato em todo o cabeçalho e conteúdo do site.
+   Bodoni Moda apenas no nome principal do Hero.
+   Não alterar aqui escala, peso, espaçamento ou transformação do texto. */
+html body header.site-header *,
+html body main * {
+    font-family: "Lato", Arial, sans-serif !important;
+}
+
+html body main section#hero.ws-hero .hero-content > h1,
+html body main section#hero.ws-hero .hero-content > h1 span {
+    font-family: "Bodoni Moda", Georgia, serif !important;
+}
