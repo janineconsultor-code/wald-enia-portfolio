@@ -3922,3 +3922,47 @@ html body main section#contacto.contacto-dados-only > .contacto-heading > h2 {
         font-size: clamp(50px, 12vw, 75px) !important;
     }
 }
+
+
+/* AJUSTE FINAL VALIDADO — FEEDBACK E CONTACTOS
+   O botão Feedback passa a usar a escala do CTA «Pedir um projeto».
+   A tipografia Bodoni Moda permanece exclusiva do nome no Hero. */
+
+html body main section#feedback .feedback-form button.feedback-submit,
+html body main section#feedback .feedback-form button.feedback-submit:hover,
+html body main section#feedback .feedback-form button.feedback-submit:focus,
+html body main section#feedback .feedback-form button.feedback-submit:focus-visible,
+html body main section#feedback .feedback-form button.feedback-submit:active {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    min-width: 173px !important;
+    min-height: 46px !important;
+    margin-top: 28px !important;
+    padding: 15px 22px !important;
+    border: 1px solid var(--color-burgundy, #7A1F2B) !important;
+    border-radius: 0 !important;
+    background: var(--color-burgundy, #7A1F2B) !important;
+    color: var(--color-stone, #E7E3DC) !important;
+    -webkit-text-fill-color: var(--color-stone, #E7E3DC) !important;
+    font-family: "Lato", Arial, sans-serif !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: none !important;
+    font-variant: normal !important;
+}
+
+/* Contactos: Lato e capitalização natural, sem transformação em maiúsculas. */
+html body main section#contacto.contacto-dados-only .contacto-heading h2,
+html body main section#contacto.contacto-dados-only .contacto-heading h2[data-pt],
+html body main section#contacto.contacto-dados-only .contacto-heading h2[data-en] {
+    font-family: "Lato", Arial, sans-serif !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    font-variant: normal !important;
+    letter-spacing: -0.04em !important;
+}
