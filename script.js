@@ -578,3 +578,74 @@ if (prebriefingForm) {
         defaultSpacing: -4
     });
 })();
+
+
+
+/* 09 — MOTION DESIGN EDITORIAL
+   Entradas subtis, revelação de grafismos e transições entre secções.
+   Respeita a preferência do sistema por movimento reduzido. */
+(function () {
+    const reduceMotion = window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (reduceMotion || !("IntersectionObserver" in window)) return;
+
+    const sections = Array.from(document.querySelectorAll("main > section"));
+    const animatedElements = [];
+
+    sections.forEach(function (section) {
+        if (section.id !== "hero") {
+            section.setAttribute("data-motion-section", "");
+        }
+
+        const selectors = [
+            "h2",
+            ".eyebrow",
+            ".section-intro",
+            ".about-image",
+            ".process-item",
+            ".project-card",
+            ".curadoria-card",
+            ".inspiration-item"
+        ];
+
+        selectors.forEach(function (selector) {
+            section.querySelectorAll(selector).forEach(function (element) {
+                if (element.closest(".project-modal, .prebriefing-modal")) return;
+                if (element.hasAttribute("data-motion")) return;
+
+                element.setAttribute("data-motion", "reveal");
+                animatedElements.push(element);
+            });
+        });
+    });
+
+    document.documentElement.classList.add("motion-enabled");
+
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+
+            entry.target.classList.add("is-motion-visible");
+
+            const section = entry.target.matches("[data-motion-section]")
+                ? entry.target
+                : entry.target.closest("[data-motion-section]");
+
+            if (section) section.classList.add("is-motion-visible");
+
+            observer.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -8% 0px"
+    });
+
+    animatedElements.forEach(function (element) {
+        observer.observe(element);
+    });
+
+    sections.forEach(function (section) {
+        if (section.id !== "hero") observer.observe(section);
+    });
+})();
