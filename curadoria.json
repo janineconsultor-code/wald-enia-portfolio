@@ -1,0 +1,19 @@
+{
+  "edicoes": [
+    {
+      "data": "2026-12-21",
+      "exemplo": true,
+      "itens": [
+        {
+          "categoria": "Editorial",
+          "titulo": "Título do exemplo — substituir",
+          "fonte": "Fonte de exemplo",
+          "url": "https://example.com/",
+          "data_fonte": "2026-12-21",
+          "resumo": "Escrevo aqui uma frase curta que resume a publicação ou o projecto consultado.",
+          "porque_me_interessa": "Explico numa frase o que me chamou a atenção e o que posso aprender com esta referência."
+        }
+      ]
+    }
+  ]
+}
