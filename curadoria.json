@@ -2,16 +2,33 @@
   "edicoes": [
     {
       "data": "2026-12-21",
-      "exemplo": true,
       "itens": [
         {
-          "categoria": "Editorial",
-          "titulo": "Título do exemplo — substituir",
-          "fonte": "Fonte de exemplo",
-          "url": "https://example.com/",
-          "data_fonte": "2026-12-21",
-          "resumo": "Escrevo aqui uma frase curta que resume a publicação ou o projecto consultado.",
-          "porque_me_interessa": "Explico numa frase o que me chamou a atenção e o que posso aprender com esta referência."
+          "categoria": "Tipografia",
+          "data_fonte": "2026-12-16",
+          "fonte": "ESAD",
+          "porque_me_interessa": "Tipografia a partir de uma história real do território. É o caminho que tentei na A Malta.",
+          "resumo": "Marcas de marinheiros galegos transformadas num sistema tipográfico funcional.",
+          "titulo": "UDRA, Gold em Typography nos ADC*E Awards 2026",
+          "url": "https://esad.pt/pt/news/udra-adce-awards-26"
+        },
+        {
+          "categoria": "Identidade",
+          "data_fonte": "2026-12-14",
+          "fonte": "RED",
+          "porque_me_interessa": "Identidades para clientes reais e pequenos. É o meu público.",
+          "resumo": "Rebranding do Estúdio GAROA e identidade comemorativa dos 25 anos da Matceramica, premiados a 10 de dezembro em Lisboa.",
+          "titulo": "RED conquista dois bronzes em Branding nos Prémios Lusófonos da Criatividade",
+          "url": "https://red.com.pt/red_conquista_dois_bronzes_premios_lusofonos/"
+        },
+        {
+          "categoria": "Tipografia",
+          "data_fonte": "2026-12-20",
+          "fonte": "FreeFont",
+          "porque_me_interessa": "A minha Bodoni grande com Lato pequena já está nessa direcção. Não preciso de mudar nada.",
+          "resumo": "As previsões apontam para serifs editoriais e letra com carácter humano, contra a sans neutra genérica.",
+          "titulo": "Tendências de tipografia para 2027, serifs editoriais expressivas",
+          "url": "https://freefont.io/typography-trends-2027/"
         }
       ]
     }
