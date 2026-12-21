@@ -4426,3 +4426,66 @@ html body main section#curadoria.curadoria-section {
         will-change: auto;
     }
 }
+
+
+/* CORRECCAO MOBILE — legibilidade no fecho da Curadoria e entrada da secção 04. */
+#curadoria .section-return {
+    margin-top: 42px;
+}
+
+#curadoria .section-return .text-link,
+#curadoria .section-return .text-link:link,
+#curadoria .section-return .text-link:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-stone);
+    background: transparent;
+    color: var(--color-stone) !important;
+    text-decoration: none;
+}
+
+#curadoria .section-return .text-link:hover,
+#curadoria .section-return .text-link:focus-visible,
+#curadoria .section-return .text-link:active {
+    border-color: var(--color-stone);
+    background: var(--color-stone);
+    color: var(--color-burgundy) !important;
+}
+
+#curadoria .section-return .text-link:focus-visible {
+    outline: 2px solid var(--color-stone);
+    outline-offset: 4px;
+}
+
+#inspiracoes.ws-inspirations .ws-inspirations__index {
+    display: block;
+    margin: 0 0 22px;
+    color: var(--color-stone) !important;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+@media (max-width: 700px) {
+    #curadoria .section-return {
+        margin-top: 32px;
+    }
+
+    #curadoria .section-return .text-link {
+        min-height: 44px;
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+
+    #inspiracoes.ws-inspirations .ws-inspirations__heading {
+        margin-top: 0;
+    }
+
+    #inspiracoes.ws-inspirations .ws-inspirations__index {
+        margin-bottom: 18px;
+        font-size: 22px;
+    }
+}
