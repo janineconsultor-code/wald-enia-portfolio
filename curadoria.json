@@ -5,30 +5,39 @@
       "itens": [
         {
           "categoria": "Tipografia",
-          "data_fonte": "2026-12-16",
+          "titulo": "Projeto UDRA distinguido nos ADC*E Awards 2026",
           "fonte": "ESAD",
-          "porque_me_interessa": "Tipografia a partir de uma história real do território. É o caminho que tentei na A Malta.",
+          "url": "https://esad.pt/pt/news/udra-adce-awards-26",
+          "data_fonte": "2026-12-16",
           "resumo": "Marcas de marinheiros galegos transformadas num sistema tipográfico funcional.",
-          "titulo": "UDRA, Gold em Typography nos ADC*E Awards 2026",
-          "url": "https://esad.pt/pt/news/udra-adce-awards-26"
+          "porque_me_interessa": "Tipografia a partir de uma história real do território. É o caminho que tentei na A Malta."
         },
         {
-          "categoria": "Identidade",
-          "data_fonte": "2026-12-14",
-          "fonte": "RED",
-          "porque_me_interessa": "Identidades para clientes reais e pequenos. É o meu público.",
-          "resumo": "Rebranding do Estúdio GAROA e identidade comemorativa dos 25 anos da Matceramica, premiados a 10 de dezembro em Lisboa.",
-          "titulo": "RED conquista dois bronzes em Branding nos Prémios Lusófonos da Criatividade",
-          "url": "https://red.com.pt/red_conquista_dois_bronzes_premios_lusofonos/"
+          "categoria": "Editorial",
+          "titulo": "Agenda Porto",
+          "fonte": "Design by OOF",
+          "url": "https://www.oof.pt/en/projetos/agenda-porto-2/",
+          "data_fonte": "2026-01-01",
+          "resumo": "Paginação mensal da agenda cultural do Porto, capa mais editorial e grelha de eventos mais densa sem acrescentar páginas.",
+          "porque_me_interessa": "Grelha a trabalhar sob constrangimento real, como na ORIGEM."
         },
         {
-          "categoria": "Tipografia",
-          "data_fonte": "2026-12-20",
-          "fonte": "FreeFont",
-          "porque_me_interessa": "A minha Bodoni grande com Lato pequena já está nessa direcção. Não preciso de mudar nada.",
-          "resumo": "As previsões apontam para serifs editoriais e letra com carácter humano, contra a sans neutra genérica.",
-          "titulo": "Tendências de tipografia para 2027, serifs editoriais expressivas",
-          "url": "https://freefont.io/typography-trends-2027/"
+          "categoria": "Packaging",
+          "titulo": "Etiquel, GMT Gráficos e OndaGrafe entre os vencedores dos PAPIES 2026",
+          "fonte": "Revista Packaging",
+          "url": "https://www.revistapackaging.pt/index.php/especiais/41-reportagens/3712-papies-2026-premios-embalagem-rotulagem-displays",
+          "data_fonte": "2026-11-20",
+          "resumo": "Grandes prémios em rotulagem de vinho, embalagem premium e acabamentos gráficos.",
+          "porque_me_interessa": "O mapa do que a indústria gráfica portuguesa premia. Papel, verniz e corte como decisões de design."
+        },
+        {
+          "categoria": "Packaging",
+          "titulo": "Garrafa de vinho mais leve do mundo, Red Dot Best of the Best 2026",
+          "fonte": "Universidade de Leiria",
+          "url": "https://www.ulo.pt/wp-content/uploads/2026/07/proj260g_-premio_red_dot_design_award8_7_26.pdf",
+          "data_fonte": "2026-07-08",
+          "resumo": "Garrafa de 75 cl com 260 gramas e até 80% de vidro reciclado.",
+          "porque_me_interessa": "Sustentabilidade medida em gramas, não em discurso. Liga à ORIGEM."
         }
       ]
     }
