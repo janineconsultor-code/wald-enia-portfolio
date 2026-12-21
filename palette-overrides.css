@@ -4024,8 +4024,8 @@ html body main section#hero.ws-hero .hero-content > h1 span {
 html body main section#curadoria.curadoria-section {
     position: relative;
     padding: 140px var(--page-gutter) 150px;
-    background: var(--color-stone);
-    color: var(--color-navy);
+    background: var(--color-burgundy);
+    color: var(--color-stone);
 }
 
 #curadoria .curadoria-header {
@@ -4036,13 +4036,13 @@ html body main section#curadoria.curadoria-section {
 
 #curadoria .curadoria-header .eyebrow {
     margin: 0 0 24px;
-    color: var(--color-burgundy);
+    color: var(--color-stone);
 }
 
 #curadoria .curadoria-header h2 {
     max-width: 900px;
     margin: 0;
-    color: var(--color-navy);
+    color: var(--color-stone);
     font-size: clamp(55px, 7vw, 105px);
     font-weight: 600;
     line-height: 0.91;
@@ -4055,13 +4055,13 @@ html body main section#curadoria.curadoria-section {
     width: 54px;
     height: 3px;
     margin: 24px 0 18px;
-    background: var(--color-burgundy);
+    background: var(--color-stone);
 }
 
 #curadoria .curadoria-header .section-intro {
     max-width: 580px;
     margin: 0;
-    color: var(--color-navy);
+    color: var(--color-stone);
     font-size: 15px;
     line-height: 1.8;
 }
@@ -4090,10 +4090,10 @@ html body main section#curadoria.curadoria-section {
 #curadoria .curadoria-archive-button {
     min-height: 38px;
     padding: 11px 16px;
-    border: 1px solid var(--color-navy);
+    border: 1px solid var(--color-stone);
     border-radius: 0;
     background: transparent;
-    color: var(--color-navy);
+    color: var(--color-stone);
     font: 700 10px/1.2 "Lato", Arial, sans-serif;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -4103,9 +4103,9 @@ html body main section#curadoria.curadoria-section {
 
 #curadoria .curadoria-filter:hover,
 #curadoria .curadoria-filter.is-active {
-    border-color: var(--color-navy);
-    background: var(--color-navy);
-    color: var(--color-stone);
+    border-color: var(--color-stone);
+    background: var(--color-stone);
+    color: var(--color-burgundy);
 }
 
 #curadoria .curadoria-filter:focus-visible,
@@ -4117,7 +4117,7 @@ html body main section#curadoria.curadoria-section {
 
 #curadoria .curadoria-edition-date {
     margin: 0;
-    color: var(--color-burgundy);
+    color: var(--color-stone);
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -4140,8 +4140,8 @@ html body main section#curadoria.curadoria-section {
 #curadoria .curadoria-category-title {
     margin: 0 0 16px;
     padding-bottom: 10px;
-    border-bottom: 1px solid rgba(20, 33, 61, 0.24);
-    color: var(--color-burgundy);
+    border-bottom: 1px solid rgba(231, 227, 220, 0.45);
+    color: var(--color-stone);
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -4227,12 +4227,12 @@ html body main section#curadoria.curadoria-section {
 #curadoria .curadoria-archive {
     margin-top: 48px;
     padding-top: 24px;
-    border-top: 1px solid rgba(20, 33, 61, 0.25);
+    border-top: 1px solid rgba(231, 227, 220, 0.45);
 }
 
 #curadoria .curadoria-archive h3 {
     margin: 0 0 16px;
-    color: var(--color-navy);
+    color: var(--color-stone);
     font-size: 20px;
     font-weight: 600;
     letter-spacing: -0.02em;
@@ -4245,17 +4245,17 @@ html body main section#curadoria.curadoria-section {
 }
 
 #curadoria .curadoria-archive-button[aria-current="true"] {
-    border-color: var(--color-burgundy);
-    background: var(--color-burgundy);
-    color: var(--color-stone);
+    border-color: var(--color-stone);
+    background: var(--color-stone);
+    color: var(--color-burgundy);
 }
 
 #curadoria .curadoria-example-note {
     display: inline-block;
     margin: 0 0 16px;
     padding: 6px 9px;
-    background: var(--color-navy);
-    color: var(--color-stone);
+    background: var(--color-stone);
+    color: var(--color-burgundy);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.08em;
