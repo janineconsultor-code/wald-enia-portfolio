@@ -37,6 +37,7 @@
         <a href="#inspiracoes" data-pt="Inspirações" data-en="Inspiration">Inspirações</a>
         <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
         <a href="#feedback" data-pt="Feedback" data-en="Feedback">Feedback</a>
+        <a href="#curadoria" data-pt="Curadoria" data-en="Curation">Curadoria</a>
         <a href="#contacto" data-pt="Contacto" data-en="Contact">Contacto</a>
         <a href="./privacidade.html" data-pt="Privacidade" data-en="Privacy">Privacidade</a>
     </nav>
@@ -314,6 +315,36 @@
                 data-pt="↑ Voltar ao menu" data-en="↑ Back to menu">↑ Voltar ao menu</a>
         </div>
     </section>
+
+
+<section id="curadoria" class="curadoria-section" aria-labelledby="curadoria-title">
+    <div class="curadoria-header">
+        <p class="eyebrow">CURADORIA</p>
+        <h2 id="curadoria-title">Curadoria de Design</h2>
+        <span class="curadoria-rule" aria-hidden="true"></span>
+        <p class="section-intro">O que ando a ver e a guardar. Design editorial, identidade e tipografia, com o porquê de cada escolha.</p>
+    </div>
+    <div class="curadoria-controls">
+        <div class="curadoria-filters" role="group" aria-label="Filtrar curadoria por categoria" id="curadoria-filters">
+            <button type="button" class="curadoria-filter is-active" data-category="Todas" aria-pressed="true">Todas</button>
+            <button type="button" class="curadoria-filter" data-category="Editorial" aria-pressed="false">Editorial</button>
+            <button type="button" class="curadoria-filter" data-category="Identidade" aria-pressed="false">Identidade</button>
+            <button type="button" class="curadoria-filter" data-category="Packaging" aria-pressed="false">Packaging</button>
+            <button type="button" class="curadoria-filter" data-category="Tipografia" aria-pressed="false">Tipografia</button>
+            <button type="button" class="curadoria-filter" data-category="Estúdios" aria-pressed="false">Estúdios</button>
+        </div>
+        <p class="curadoria-edition-date" id="curadoria-edition-date" aria-live="polite"></p>
+    </div>
+    <p class="curadoria-status" id="curadoria-status" role="status" aria-live="polite">A carregar a curadoria…</p>
+    <div class="curadoria-content" id="curadoria-content"></div>
+    <div class="curadoria-archive">
+        <h3>Arquivo de edições</h3>
+        <div class="curadoria-archive-list" id="curadoria-archive"></div>
+    </div>
+    <div class="section-return">
+        <a href="#hero" class="text-link">↑ Voltar ao menu</a>
+    </div>
+</section>
 
 <section class="inspirations ws-inspirations" id="inspiracoes">
         <div class="section-heading ws-inspirations__heading">
@@ -1906,5 +1937,6 @@
 </footer>
 
 <script src="./script.js" defer></script>
+<script src="./curadoria.js" defer></script>
 </body>
 </html>
