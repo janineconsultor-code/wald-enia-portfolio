@@ -115,7 +115,7 @@
         .then(function (data) {
             if (!data || !Array.isArray(data.edicoes) || !data.edicoes.length) throw new Error("Sem edições.");
             editions = data.edicoes.filter(function (edition) {
-                return edition && /^\\d{4}-\\d{2}-\\d{2}$/.test(edition.data) && Array.isArray(edition.itens);
+                return edition && /^\d{4}-\d{2}-\d{2}$/.test(edition.data) && Array.isArray(edition.itens);
             }).sort(function (a, b) { return b.data.localeCompare(a.data); });
             if (!editions.length) throw new Error("Sem edições válidas.");
             selectedEdition = editions[0];
