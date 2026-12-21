@@ -582,7 +582,7 @@ if (prebriefingForm) {
 
 
 /* 09 — MOTION DESIGN EDITORIAL
-   Entradas subtis, revelação de grafismos e transições entre secções.
+   Movimento aplicado aos elementos reais do layout, sem grafismos acrescentados.
    Respeita a preferência do sistema por movimento reduzido. */
 (function () {
     const reduceMotion = window.matchMedia &&
@@ -594,27 +594,25 @@ if (prebriefingForm) {
     const animatedElements = [];
 
     sections.forEach(function (section) {
-        if (section.id !== "hero") {
-            section.setAttribute("data-motion-section", "");
-        }
+        if (section.id === "hero") return;
 
-        const selectors = [
-            "h2",
-            ".eyebrow",
-            ".section-intro",
-            ".about-image",
-            ".process-item",
-            ".project-card",
-            ".curadoria-card",
-            ".inspiration-item"
+        section.setAttribute("data-motion-section", "");
+
+        const stagedSelectors = [
+            [".eyebrow", "motion-step-1"],
+            ["h2", "motion-step-2"],
+            [".section-intro", "motion-step-3"],
+            [".about-image", "motion-step-4"],
+            [".process-item, .project-card, .curadoria-card, .inspiration-item, .ws-inspiration-card", "motion-step-4"],
+            [".section-return", "motion-step-5"]
         ];
 
-        selectors.forEach(function (selector) {
-            section.querySelectorAll(selector).forEach(function (element) {
+        stagedSelectors.forEach(function (entry) {
+            section.querySelectorAll(entry[0]).forEach(function (element) {
                 if (element.closest(".project-modal, .prebriefing-modal")) return;
                 if (element.hasAttribute("data-motion")) return;
-
                 element.setAttribute("data-motion", "reveal");
+                element.classList.add(entry[1]);
                 animatedElements.push(element);
             });
         });
@@ -625,7 +623,6 @@ if (prebriefingForm) {
     const observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
             if (!entry.isIntersecting) return;
-
             entry.target.classList.add("is-motion-visible");
 
             const section = entry.target.matches("[data-motion-section]")
@@ -633,12 +630,11 @@ if (prebriefingForm) {
                 : entry.target.closest("[data-motion-section]");
 
             if (section) section.classList.add("is-motion-visible");
-
             observer.unobserve(entry.target);
         });
     }, {
-        threshold: 0.12,
-        rootMargin: "0px 0px -8% 0px"
+        threshold: 0.08,
+        rootMargin: "0px 0px -5% 0px"
     });
 
     animatedElements.forEach(function (element) {
