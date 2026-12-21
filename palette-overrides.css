@@ -4308,3 +4308,133 @@ html body main section#curadoria.curadoria-section {
         transition: none;
     }
 }
+
+
+
+/* MOTION DESIGN — ENTRADA DE TÍTULOS, GRAFISMOS E TRANSIÇÕES */
+@keyframes ws-hero-enter {
+    from { opacity: 0; transform: translateY(22px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#hero .ws-hero__eyebrow {
+    animation: ws-hero-enter 650ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+#hero .hero-content h1 {
+    animation: ws-hero-enter 850ms 100ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+#hero .ws-hero__description {
+    animation: ws-hero-enter 750ms 220ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+#hero .ws-hero__button,
+#hero .ws-hero__video {
+    animation: ws-hero-enter 750ms 340ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+#hero .hero-scroll {
+    animation: ws-hero-enter 700ms 500ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+.motion-enabled main > section[data-motion-section] {
+    position: relative;
+}
+
+.motion-enabled main > section[data-motion-section]::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: var(--page-gutter, 8vw);
+    width: min(96px, 18vw);
+    height: 2px;
+    background: currentColor;
+    opacity: 0.42;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 800ms cubic-bezier(.2,.7,.2,1);
+}
+
+.motion-enabled main > section[data-motion-section].is-motion-visible::before {
+    transform: scaleX(1);
+}
+
+.motion-enabled [data-motion="reveal"] {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+    transition:
+        opacity 680ms cubic-bezier(.2,.7,.2,1),
+        transform 780ms cubic-bezier(.2,.7,.2,1);
+    will-change: opacity, transform;
+}
+
+.motion-enabled [data-motion="reveal"].is-motion-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+.motion-enabled .process-grid .process-item:nth-child(2),
+.motion-enabled .project-grid .project-card:nth-child(2),
+.motion-enabled .curadoria-grid .curadoria-card:nth-child(2),
+.motion-enabled .inspiration-grid .inspiration-item:nth-child(2) {
+    transition-delay: 90ms;
+}
+
+.motion-enabled .process-grid .process-item:nth-child(3),
+.motion-enabled .project-grid .project-card:nth-child(3),
+.motion-enabled .curadoria-grid .curadoria-card:nth-child(3),
+.motion-enabled .inspiration-grid .inspiration-item:nth-child(3) {
+    transition-delay: 180ms;
+}
+
+.motion-enabled .process-grid .process-item:nth-child(4),
+.motion-enabled .project-grid .project-card:nth-child(4),
+.motion-enabled .curadoria-grid .curadoria-card:nth-child(4),
+.motion-enabled .inspiration-grid .inspiration-item:nth-child(4) {
+    transition-delay: 270ms;
+}
+
+/* Os grafismos existentes acompanham a entrada do conteúdo, sem criar ornamentos novos. */
+.motion-enabled .process-item,
+.motion-enabled .project-card,
+.motion-enabled .curadoria-card {
+    transition-property: opacity, transform, box-shadow;
+}
+
+.motion-enabled .about-image img,
+.motion-enabled .project-card img,
+.motion-enabled .inspiration-item img {
+    transition: transform 900ms cubic-bezier(.2,.7,.2,1);
+}
+
+.motion-enabled .about-image.is-motion-visible img,
+.motion-enabled .project-card.is-motion-visible img,
+.motion-enabled .inspiration-item.is-motion-visible img {
+    transform: scale(1.015);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #hero .ws-hero__eyebrow,
+    #hero .hero-content h1,
+    #hero .ws-hero__description,
+    #hero .ws-hero__button,
+    #hero .ws-hero__video,
+    #hero .hero-scroll {
+        animation: none !important;
+    }
+
+    .motion-enabled main > section[data-motion-section]::before,
+    .motion-enabled [data-motion="reveal"] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .motion-enabled .about-image img,
+    .motion-enabled .project-card img,
+    .motion-enabled .inspiration-item img {
+        transition: none;
+        transform: none;
+    }
+}
