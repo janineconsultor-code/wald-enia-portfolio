@@ -1,6 +1,106 @@
 {
   "edicoes": [
     {
+      "data": "2026-12-26",
+      "itens": [
+        {
+          "categoria": "Identidade",
+          "titulo": "WYcreative dá vida à identidade do primeiro Festival Literário Internacional de Sintra",
+          "fonte": "WYgroup",
+          "url": "https://wygroup.net/pt/journal/wycreative-da-vida-a-identidade-do-primeiro-festival-literario-internacional-de-sintra",
+          "data_fonte": "2026-11-18",
+          "resumo": "Identidade criada de raiz para o FLIS, primeira edição de 13 a 22 de novembro de 2026 em Sintra, conceito A literatura vive aqui. As letras FLIS foram desconstruídas: barra do F como livro, traço do L como diálogo, quadrado do I como encontro, curva do S como emoção.",
+          "porque_me_interessa": "É Sintra e mostra como uma letra pode virar sistema, caminho próximo do meu monograma e da A Malta."
+        },
+        {
+          "categoria": "Identidade",
+          "titulo": "Prémio cartaz 3 de dezembro",
+          "fonte": "Instituto para os Direitos das Pessoas com Deficiência",
+          "url": "https://idipd.mtsss.gov.pt/cartaz-3-de-dezembro",
+          "data_fonte": "2026",
+          "resumo": "Vencedores de 2026 do prémio de cartaz. Primeiro prémio para Eu vejo uma pessoa. E tu?, de Isabel Pereira e Carla Correia. Menções honrosas para Espera. Ainda estou a dizer. e Juntos fazemos sentido!. Data de publicação não indicada na página.",
+          "porque_me_interessa": "Três soluções gráficas diferentes para o mesmo tema, com corte e papel como mensagem, ligadas ao meu processo manual e à ORIGEM."
+        },
+        {
+          "categoria": "Packaging",
+          "titulo": "Red Dot award 2026: five for Portugal, three for Nabeiro",
+          "fonte": "Lisbohemian",
+          "url": "https://lisbohemian.com/red-dot-award-2026-portugal-nabeiro-coffee/",
+          "data_fonte": "2026",
+          "resumo": "Cinco Red Dot ligados a trabalho feito em Portugal no Red Dot Award Brands and Communication Design 2026, gala a 6 de novembro de 2026 em Berlim. Peter Schmidt Group Lisboa ganhou três, Bellissimo e Signature Delta Cafés. Another Collective ganhou dois, Brusco e HOST Douro. Data da página não indicada.",
+          "porque_me_interessa": "Packaging premiado como hierarquia, público e sistema de marca, leitura directa para o Pedaços de Cacau."
+        },
+        {
+          "categoria": "Estúdios",
+          "titulo": "BYDAS conquista Ouro nos Prémios Lusófonos da Criatividade",
+          "fonte": "BYDAS",
+          "url": "https://www.bydas.com/pt/blog/bydas-ouro-premios-lusofonos-criatividade-chocolataria-equador",
+          "data_fonte": "2026-12-11",
+          "resumo": "Loja online da Chocolataria Equador ganhou Ouro nos Prémios Lusófonos da Criatividade, entregues a 10 de dezembro de 2026 em Lisboa. Conceito Bean to Boutique organiza a navegação pelas etapas do cacau, com vídeo, animações e personalizador de caixas.",
+          "porque_me_interessa": "Marca independente portuguesa de chocolate onde identidade, origem e embalagem viram estrutura, ligação directa ao Pedaços de Cacau."
+        },
+        {
+          "categoria": "Tipografia",
+          "titulo": "Bernadete",
+          "fonte": "Behance",
+          "url": "https://www.behance.net/gallery/259220691/Bernadete",
+          "data_fonte": "2026",
+          "resumo": "Família sans serif humanista para textos longos, desenvolvida no FontePRO da Plau e shortlist do BDA Prêmio Brasileiro de Design em 2026. Segundo o autor, 8 pesos com itálicos, 16 estilos, mais de 600 glifos e suporte a mais de 220 idiomas. Data não indicada na página.",
+          "porque_me_interessa": "Legibilidade desenhada em ink traps, aberturas e altura x, para ler fontes de texto com outros olhos."
+        }
+      ]
+    },
+    {
+      "data": "2026-12-24",
+      "itens": [
+        {
+          "categoria": "Identidade",
+          "titulo": "Inovar em uma categoria tradicional: projeto criado em Maringá conquista dois prêmios em Portugal",
+          "fonte": "Tudo PR",
+          "url": "https://tudopr.com/inovar-em-uma-categoria-tradicional-projeto-criado-em-maringa-conquista-dois-premios-em-portugal",
+          "data_fonte": "2026-12-21",
+          "resumo": "Identidade da Mono Jiu-Jitsu com dois bronzes nos Prémios Lusófonos da Criatividade, em Naming e Imagem Corporativa.",
+          "porque_me_interessa": "Um nome pode carregar o sistema visual inteiro."
+        },
+        {
+          "categoria": "Packaging",
+          "titulo": "Falatório Tinto 2022 ganha prémio de design no Wine in Azores 2026",
+          "fonte": "Descubre Magazine",
+          "url": "https://descubremagazine.pt/2026/11/17/falatorio-tinto-2022-wine-in-azores-2026/",
+          "data_fonte": "2026-11-17",
+          "resumo": "Rótulo de João Pombeiro em primeiro lugar nos Paixão Pelo Vinho Design Awards 2026.",
+          "porque_me_interessa": "A história do produto como estrutura do rótulo. Liga ao Pedaços de Cacau."
+        },
+        {
+          "categoria": "Estúdios",
+          "titulo": "BYDAS conquista Bronze nos Prémios Lusófonos da Criatividade",
+          "fonte": "BYDAS",
+          "url": "https://www.bydas.com/pt/blog/bydas-bronze-premios-lusofonos-criatividade-ferreira-de-sa",
+          "data_fonte": "2026-12-11",
+          "resumo": "Website da Ferreira de Sá, marca portuguesa de tapetes de luxo fundada em 1946, premiado em Lisboa.",
+          "porque_me_interessa": "Identidade artesanal a passar para o ecrã."
+        },
+        {
+          "categoria": "Tipografia",
+          "titulo": "Visual identity and type design for Ampersand Publishing",
+          "fonte": "Design Skill Magazine",
+          "url": "https://designskill.org/winner/visual-identity-and-type-design-for-ampersand-publishing-silver-winner-2026-custom-typography-and-type-design-ie-awards/",
+          "data_fonte": "2026",
+          "resumo": "Editora independente com família tipográfica própria, mais de 670 glifos, premiada em 2026.",
+          "porque_me_interessa": "A letra a nascer do conceito."
+        },
+        {
+          "categoria": "Editorial",
+          "titulo": "Design Magazine Awards 2026: Editorial & Publication Winners",
+          "fonte": "Design Magazine",
+          "url": "https://designmagazine.com.au/design-magazine-awards-2026/editorial-publication/",
+          "data_fonte": "2026-12-01",
+          "resumo": "Publicações premiadas onde papel, encadernação e formato também comunicam.",
+          "porque_me_interessa": "Produção gráfica como parte do conceito. Liga à ORIGEM."
+        }
+      ]
+    },
+    {
       "data": "2026-12-21",
       "itens": [
         {
