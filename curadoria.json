@@ -1,6 +1,38 @@
 {
   "edicoes": [
     {
+      "data": "2026-12-30",
+      "itens": [
+        {
+          "categoria": "Editorial",
+          "titulo": "The 2026 winners",
+          "fonte": "Bologna Children's Book Fair",
+          "url": "https://www.bolognachildrensbookfair.com/en/awards/indie-authors-book-jacket-awards/the-2026-winners/16535.html",
+          "data_fonte": "2026",
+          "resumo": "Tiago Galo, de Lisboa, venceu o Indie Authors Children and YA Book Jacket Award 2026 com a capa de Eu não sei. O júri elogiou a marca gestual forte, a paleta e a força empática da composição. Data de publicação não indicada na página.",
+          "porque_me_interessa": "Uma capa pode viver de um gesto e de cor, sem encher. Para o livro Florescer e para a ORIGEM, vale testar um só gesto forte antes de acrescentar elementos."
+        },
+        {
+          "categoria": "Packaging",
+          "titulo": "Design Magazine Awards 2026: Packaging & Product Winners",
+          "fonte": "Design Magazine",
+          "url": "https://designmagazine.com.au/design-magazine-awards-2026/packaging-product/",
+          "data_fonte": "2026-12-01",
+          "resumo": "Cinco entradas reconhecidas, com o júri a premiar sobretudo estrutura. Mountain Form mostra rebites e junções, o perfume nomo chega plano e monta-se em cacto e Verdadero Tequila mantém paleta verde e cavalo na garrafa, no rótulo e na oferta.",
+          "porque_me_interessa": "Construção visível como identidade ou sistema gráfico consistente. No Pedaços de Cacau, decidir cedo qual destas vias manda."
+        },
+        {
+          "categoria": "Identidade",
+          "titulo": "Aqua Libra's droplet 'A' unified cans, multipacks and refill taps in one identity",
+          "fonte": "The Drum",
+          "url": "https://www.thedrum.com/awards-case-study/aqua-libra-s-droplet-a-unified-cans-multipacks-and-refill-taps-in-one-identity",
+          "data_fonte": "2026-12-02",
+          "resumo": "Três pratas nos The Drum Awards Festival 2026, em identidade, ilustração e packaging. Um A em forma de gota e ilustrações feitas à mão ligam latas, multipacks e torneiras de refill. O número de 5% citado no caso vem sem fonte nem método visíveis e não fica como facto comprovado.",
+          "porque_me_interessa": "Uma letra com forma própria a organizar suportes muito diferentes, perto do meu monograma e da A Malta."
+        }
+      ]
+    },
+    {
       "data": "2026-12-26",
       "itens": [
         {
@@ -47,6 +79,15 @@
           "data_fonte": "2026",
           "resumo": "Família sans serif humanista para textos longos, desenvolvida no FontePRO da Plau e shortlist do BDA Prêmio Brasileiro de Design em 2026. Segundo o autor, 8 pesos com itálicos, 16 estilos, mais de 600 glifos e suporte a mais de 220 idiomas. Data não indicada na página.",
           "porque_me_interessa": "Legibilidade desenhada em ink traps, aberturas e altura x, para ler fontes de texto com outros olhos."
+        },
+        {
+          "categoria": "Editorial",
+          "titulo": "Exposição Uma Aventura em Lisboa",
+          "fonte": "Faculdade de Ciências da Universidade de Lisboa",
+          "url": "https://ciencias.ulisboa.pt/eventos/exposicao-uma-aventura-em-lisboa",
+          "data_fonte": "2026-12-04",
+          "resumo": "Exposição de entrada livre, patente até 6 de janeiro de 2027 no Caleidoscópio, celebra 44 anos da coleção de Ana Maria Magalhães e Isabel Alçada com 69 capas de livros e um percurso visual pela história da série.",
+          "porque_me_interessa": "Evento de design editorial em Lisboa: evolução de capas, sistema visual de uma série e memória gráfica de gerações de leitores. Liga à ORIGEM e ao livro Florescer."
         }
       ]
     },
