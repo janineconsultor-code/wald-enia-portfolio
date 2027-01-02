@@ -287,6 +287,9 @@ if (serviceSelect) {
 const prebriefingForm = document.querySelector("#prebriefing-form");
 const formFeedback = document.querySelector("#form-feedback");
 
+/* URL do Cloudflare Worker. Enquanto estiver vazio, mantém-se o envio actual. */
+const NOTION_WORKER_URL = "";
+
 if (prebriefingForm) {
     prebriefingForm.addEventListener("submit", function (event) {
         // Validar anexos antes do envio: até 3 ficheiros, 10 MB no total,
@@ -354,6 +357,70 @@ if (prebriefingForm) {
 
         if (!prebriefingForm.reportValidity()) {
             event.preventDefault();
+            return;
+        }
+
+        // Quando o Worker estiver configurado, regista primeiro os dados no Notion.
+        // Só após confirmação é iniciado o envio original ao FormSubmit (incluindo anexos).
+        if (NOTION_WORKER_URL) {
+            event.preventDefault();
+
+            let idField = prebriefingForm.querySelector('input[name="submission_id"]');
+            if (!idField) {
+                idField = document.createElement("input");
+                idField.type = "hidden";
+                idField.name = "submission_id";
+                idField.value = (window.crypto && crypto.randomUUID)
+                    ? crypto.randomUUID()
+                    : "sub-" + Date.now() + "-" + Math.random().toString(36).slice(2);
+                prebriefingForm.appendChild(idField);
+            }
+
+            let honeypot = prebriefingForm.querySelector('input[name="website"]');
+            if (!honeypot) {
+                honeypot = document.createElement("input");
+                honeypot.type = "text";
+                honeypot.name = "website";
+                honeypot.tabIndex = -1;
+                honeypot.autocomplete = "off";
+                honeypot.setAttribute("aria-hidden", "true");
+                honeypot.style.position = "absolute";
+                honeypot.style.left = "-10000px";
+                prebriefingForm.appendChild(honeypot);
+            }
+
+            if (formFeedback) {
+                formFeedback.textContent = document.documentElement.lang === "en"
+                    ? "Saving your request. Please wait..."
+                    : "A guardar o teu pedido. Aguarda, por favor...";
+                formFeedback.setAttribute("role", "status");
+                formFeedback.setAttribute("aria-live", "polite");
+            }
+
+            fetch(NOTION_WORKER_URL, {
+                method: "POST",
+                body: new FormData(prebriefingForm)
+            })
+                .then(function (response) {
+                    return response.json().then(function (data) {
+                        if (!response.ok || !data.ok) {
+                            throw new Error(data.error || "Não foi possível guardar o pedido.");
+                        }
+                        return data;
+                    });
+                })
+                .then(function () {
+                    HTMLFormElement.prototype.submit.call(prebriefingForm);
+                })
+                .catch(function (error) {
+                    if (formFeedback) {
+                        formFeedback.textContent = document.documentElement.lang === "en"
+                            ? "We could not save your request. Please try again. " + error.message
+                            : "Não foi possível guardar o pedido. Tenta novamente. " + error.message;
+                        formFeedback.setAttribute("role", "alert");
+                        formFeedback.setAttribute("aria-live", "assertive");
+                    }
+                });
             return;
         }
 
