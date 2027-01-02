@@ -397,9 +397,28 @@ if (prebriefingForm) {
                 formFeedback.setAttribute("aria-live", "polite");
             }
 
+            // Envia apenas campos de texto para o Worker; os anexos ficam fora
+            // deste pedido e seguem directamente pelo formulário para o FormSubmit.
+            const workerFields = {};
+            new FormData(prebriefingForm).forEach(function (value, key) {
+                if (value instanceof File || key === "submission_id" || key === "website") return;
+                if (Object.prototype.hasOwnProperty.call(workerFields, key)) {
+                    workerFields[key] = Array.isArray(workerFields[key])
+                        ? workerFields[key].concat(value)
+                        : [workerFields[key], value];
+                } else {
+                    workerFields[key] = value;
+                }
+            });
+
             fetch(NOTION_WORKER_URL, {
                 method: "POST",
-                body: new FormData(prebriefingForm)
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    submission_id: idField.value,
+                    website: honeypot.value,
+                    fields: workerFields
+                })
             })
                 .then(function (response) {
                     return response.json().then(function (data) {
