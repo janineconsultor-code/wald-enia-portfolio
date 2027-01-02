@@ -60,35 +60,26 @@ export default {
       return json({ ok: false, error: "A integração ainda não está configurada." }, 503, origin);
     }
 
-    let form;
+    let payload;
     try {
-      form = await request.formData();
+      payload = await request.json();
     } catch {
       return json({ ok: false, error: "Não foi possível ler os dados do formulário." }, 400, origin);
     }
 
     // Campo-armadilha anti-spam. Deve permanecer vazio para utilizadores reais.
-    if (String(form.get("website") || "").trim()) {
+    if (String(payload.website || "").trim()) {
       return json({ ok: false, error: "Submissão inválida." }, 400, origin);
     }
 
-    const submissionId = String(form.get("submission_id") || "").trim();
-    const brand = String(form.get("marca") || "").trim();
-    const email = String(form.get("email") || "").trim();
+    const submissionId = String(payload.submission_id || "").trim();
+    const fields = payload.fields && typeof payload.fields === "object" ? payload.fields : {};
+    const brand = String(fields.marca || "").trim();
+    const email = String(fields.email || "").trim();
 
     if (!submissionId || !/^[a-zA-Z0-9-]{20,80}$/.test(submissionId) ||
-        !brand || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        !brand || !email || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) {
       return json({ ok: false, error: "Faltam dados obrigatórios ou o identificador é inválido." }, 422, origin);
-    }
-
-    const fields = {};
-    for (const [key, value] of form.entries()) {
-      if (key === "website" || key === "submission_id" || value instanceof File) continue;
-      if (Object.prototype.hasOwnProperty.call(fields, key)) {
-        fields[key] = Array.isArray(fields[key]) ? [...fields[key], value] : [fields[key], value];
-      } else {
-        fields[key] = value;
-      }
     }
 
     const notionHeaders = {
