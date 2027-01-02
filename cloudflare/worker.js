@@ -9,7 +9,7 @@
  */
 
 const ALLOWED_ORIGIN = "https://janineconsultor-code.github.io";
-const NOTION_VERSION = "2025-09-03";
+const NOTION_VERSION = "2026-12-01";
 
 function json(data, status, origin) {
   return new Response(JSON.stringify(data), {
